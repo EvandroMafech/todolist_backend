@@ -1,0 +1,51 @@
+
+*{ /* Muda todos os elementos */  
+    margin: 0; /* Zera todas as margem */
+    padding: 0; /* Zera todos os preenchimentos */
+    box-sizing: border-box; /* Define borda e preenchimento */
+}
+
+body{ 
+    background-color: #222020; 
+    display: flex; /*Transforma o <body> em um contêiner flexível, permitindo o uso de propriedades de alinhamento e distribuição de itens (elementos filhos) dentro dele.*/
+    min-height: 100vh; /* define que o elemento ocupe toda a região visível*/
+    align-items: center; /* Alinhamento vertical */
+    justify-content: center; /* Alinhamento horizontal */
+    flex-direction: column; /* coloca os elementos em coluna */
+    color: rgb(0, 0, 0); /* cor da fonte */   
+
+}
+
+form{
+   padding: 10px;
+   width:  100%;
+}
+
+button{
+      width: 90px;
+      padding: 10px;  
+      border-radius: 15px;
+      font-size: 1rem;
+      border: none;
+      font-weight: bold;
+}
+
+input{
+    padding: 10px;
+    width: 300px;
+    border-radius: 15px;
+          border: none;
+}
+
+#post{
+    background-color: yellow;
+}
+#get{
+    background-color: green;
+}
+#put{
+    background-color: blue;
+}
+#delete{
+    background-color: red;
+}
