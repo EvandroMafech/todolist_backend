@@ -1,4 +1,5 @@
 const taskModel = require("../models/taskModel")
+const path = require("path")
 
 const getAll = async (req,res) => {
     const tasks = await taskModel.getAll()
@@ -26,10 +27,15 @@ return res.status(200).json({msg: "Uptate realizado com sucesso!"})
 
 }
 
+const getIndex = async (req,res) => {
+    return res.sendFile(path.join(__dirname,"..","..", "frontend", "index.html"));
+}
+
 
 module.exports = {
     getAll,
     createTask,
     deleteTask,
-    updateTask
+    updateTask,
+    getIndex
 } 
