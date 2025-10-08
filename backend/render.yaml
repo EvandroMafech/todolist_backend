@@ -1,9 +1,0 @@
-services:
-  - type: web
-    name: todo-list
-    env: docker
-    plan: free
-    autoDeploy: true
-    dockerfilePath: ./Dockerfile
-    branch: main
-   
