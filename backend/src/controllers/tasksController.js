@@ -26,9 +26,10 @@ return res.status(200).json({msg: "Uptate realizado com sucesso!"})
 
 }
 
+
 module.exports = {
     getAll,
     createTask,
     deleteTask,
-    updateTask 
+    updateTask
 } 

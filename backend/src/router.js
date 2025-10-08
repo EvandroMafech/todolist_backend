@@ -1,8 +1,13 @@
 const express = require("express")
+const path = require("path")
 const tasksController = require("./controllers/tasksController")
 const tasksMiddelware = require("./middlewares/tasksMiddleware")
 
 const router = express.Router()
+
+router.get("/", (req, res) => { 
+  return res.sendFile(path.join(__dirname,"..", "public", "index.html"));
+});
 
 router.get("/tasks",tasksController.getAll)
 router.post("/tasks",tasksMiddelware.validateFieldTtitle,tasksController.createTask)
